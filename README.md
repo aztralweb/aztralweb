@@ -15,7 +15,7 @@
 <img src="https://file.garden/aG2KGrGWWTR0az6h/github%20miscs/riyu.stare.misc" width="150" height="45" alt="Description" align="left"> ‎ ‎
 
    [main rentry](https://rentry.co/astralweb) $${\color{#de2849}⟡}$$    [strawpage](https://astralweb.straw.page/) $${\color{#de2849}⟡}$$    [atabook](https://astralweb.atabook.org/) $${\color{#de2849}⟡}$$    [guns.lol](https://guns.lol/astralweb)   
-   [pt boundaries](https://rentry.co/silkthreads)
+   [pt boundaries](https://rentry.co/silkthreads) $${\color{#de2849}⟡}$$ [color my tree](https://colormytree.me/2026/01M9TMS65TJ57JV71Y5GCPBW4Q)
 
 | $${\color{#a88288}About \space \space me}$$   <img src="https://file.garden/aG2KGrGWWTR0az6h/github%20miscs/pixels/pix3" width="25" height="20" alt="Description" align="justify"> | 
 | :---         |
